@@ -1,0 +1,14 @@
+[commit]
+	gpgSign = true
+[gpg]
+	format = ssh
+[init]
+	defaultObjectFormat = sha256
+[push]
+	autoSetupRemote = true
+[tag]
+	gpgSign = true
+[user]
+	email = ulnehzuy@proton.me
+	name = ulnehzuy
+	signingKey = ~/.ssh/id_ecdsa.pub
